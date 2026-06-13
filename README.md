@@ -152,7 +152,7 @@ streamlit run app.py
 
 ### 👨‍💻 Developer Information
 
-![Developer Information](assets/DeveloperInfo.png)
+![Developer Information](assets/DevloperInfo.png)
 
 ## 👨‍💻 Developer
 
