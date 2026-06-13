@@ -51,7 +51,7 @@ This project aims to predict California housing prices based on various demograp
 | Category | Technologies |
 |-----------|--------------|
 | Programming Language | Python |
-| Data Analysis | Pandas, NumPy |
+| Data Analysis | Pandas, NumPy,Matplotlib,Seabron |
 | Machine Learning | Scikit-Learn |
 | Model Persistence | Joblib |
 | Frontend | Streamlit |
